@@ -296,6 +296,7 @@ const nuevos = [
   ['tecla-alt', 'Texto y entrada', 'shell: tecla-alt', s('M3.500 7H8l6 10h6.500M14 7h6.500')],
   ['tecla-supr', 'Texto y entrada', 'shell: tecla-supr', flipX(m(ks('M12 9.500l5 5M17 9.500l-5 5'), f('M9.200 5.500h8.800a2.500 2.500 0 0 1 2.500 2.500v8a2.500 2.500 0 0 1-2.500 2.500H9.200a2.500 2.500 0 0 1-1.900-.9L3.200 12.900a1.300 1.300 0 0 1 0-1.700l4.100-4.800a2.500 2.500 0 0 1 1.900-.9z')))],
   ['mayusculas', 'Texto y entrada', 'shell: mayus', fr('M12 3.500l8.500 8.500h-4.500v7a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-7H3.500z')],
+  ['bloq-mayusculas', 'Texto y entrada', 'shell: mayus-fija', `<g transform="translate(1.200 -0.900) scale(0.900)">${fr('M12 3.500l8.500 8.500h-4.500v7a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-7H3.500z')}</g>` + s('M7.800 21.300h8.400')],
   ['intro', 'Texto y entrada', 'shell: intro', s('M19.500 5.500v6a3 3 0 0 1-3 3H5M9 10.500l-4 4 4 4')],
   ['resaltador', 'Texto y entrada', 'lucide highlighter', f('M15.300 3.300a1.600 1.600 0 0 1 2.300 0l3.100 3.100a1.600 1.600 0 0 1 0 2.300L13 16.300 7.700 11z') + f('M6.800 12l5.200 5.200-1.600 1.600H7l-1.300-1.300 1.100-1.300z') + s('M3.500 20.500h6')],
   // Tiempo
